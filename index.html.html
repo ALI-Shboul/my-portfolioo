@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="المحفظة المهنية ل علي احمد الشبول، مدرب في الذكاء الاصطناعي وريادة الأعمال.">
+  <title>علي الشبول | المحفظة المهنية</title>
+  <style>
+    :root {
+      --navy: #14213d;
+      --blue: #0a74c4;
+      --light: #f3f6fb;
+      --white: #ffffff;
+      --text: #263449;
+      --muted: #65748b;
+      --border: #dce4ef;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), #176da8);
+      color: var(--white);
+      padding: 56px 20px 42px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 42px); }
+    header p { margin: 0 auto; max-width: 680px; color: #e5f2ff; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--border);
+    }
+    nav a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 20px;
+    }
+    nav a:hover { background: #e7f2fc; color: var(--blue); }
+    main { width: min(100% - 32px, 980px); margin: 28px auto; }
+    section {
+      background: var(--white);
+      margin-bottom: 20px;
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 5px 18px rgba(20,33,61,.04);
+    }
+    h2 {
+      color: var(--navy);
+      margin: 0 0 14px;
+      border-right: 5px solid var(--blue);
+      padding-right: 12px;
+      font-size: 23px;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .skill, .project {
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 15px;
+    }
+    .skill { text-align: center; font-weight: bold; }
+    .project h3 { color: var(--blue); margin: 0 0 6px; font-size: 18px; }
+    .project p { margin: 0; color: var(--muted); }
+    .contact-link {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      text-decoration: none;
+      padding: 9px 18px;
+      border-radius: 9px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    @media (max-width: 650px) {
+      .skills, .projects { grid-template-columns: 1fr; }
+      section { padding: 20px; }
+      nav { gap: 2px; }
+      nav a { padding: 5px 9px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>علي الشبول</h1>
+    <p>مدرب مهتم بالذكاء الاصطناعي وريادة الأعمال وتطوير المهارات الرقمية</p>
+  </header>
+
+  <nav aria-label="القائمة الرئيسية">
+    <a href="#about">نبذة عني</a>
+    <a href="#skills">مهاراتي</a>
+    <a href="#projects">أعمالي</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>نبذة عني</h2>
+      <p>
+        أنا علي الشبول، مدرب مهتم بريادة الأعمال والتحول الرقمي.
+        أعمل على تطوير مهارات الشباب من خلال البرامج التدريبية وورش العمل
+        في مجالات الذكاء الاصطناعي والأدوات الرقمية. أؤمن بأهمية التعلم
+        التطبيقي وتحويل الأفكار إلى مشاريع قابلة للتنفيذ.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>مهاراتي</h2>
+      <div class="skills">
+        <div class="skill">الذكاء الاصطناعي</div>
+        <div class="skill">ريادة الأعمال</div>
+        <div class="skill">تصميم مواقع إلكترونية</div>
+        <div class="skill">التسويق الرقمي</div>
+        <div class="skill">أدوات الأتمتة</div>
+        <div class="skill">التدريب والتيسير</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>أعمالي ومشاريعي</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>ورشة الذكاء الاصطناعي</h3>
+          <p>ورشة تطبيقية للتعريف بأدوات الذكاء الاصطناعي واستخداماتها في الدراسة والعمل.</p>
+        </article>
+        <article class="project">
+          <h3>برنامج ريادة الأعمال</h3>
+          <p>برنامج تدريبي يساعد المشاركين على تطوير الأفكار وتحويلها إلى نماذج مشاريع.</p>
+        </article>
+        <article class="project">
+          <h3>تطبيقات الأتمتة</h3>
+          <p>تطبيق أدوات رقمية لتنظيم المهام وتحسين إجراءات العمل اليومية.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>تواصل معي</h2>
+      <p>للتواصل والاستفسارات المهنية، يمكنك مراسلتي عبر البريد الإلكتروني:</p>
+      <a class="contact-link" href="mailto:shbouljo@gmail.com">shbouljo@gmail.com.com</a>
+    </section>
+  </main>
+
+  <footer>
+    جميع الحقوق محفوظة © 2026 - علي الشبول
+  </footer>
+</body>
+</html>
